@@ -7,7 +7,8 @@ public class FontAwesomeModule implements IconFontDescriptor {
 
     @Override
     public String ttfFileName() {
-        return "iconify/android-iconify-fontawesome.ttf";
+        // return "iconify/android-iconify-fontawesome.ttf";
+        return "iconify/fa-solid-900.ttf";
     }
 
     @Override
